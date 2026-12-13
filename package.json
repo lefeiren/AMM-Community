@@ -1,6 +1,7 @@
 {
   "name": "amm-community",
   "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "description": "AMM 社区版 · 可自行接入数据的 A 股复盘地图",

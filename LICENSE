@@ -1,0 +1,114 @@
+AMM 社区版个人使用许可
+AMM Community Personal Use License
+1.0 · 2026-12-13
+
+简体中文（English follows）
+
+1. 适用范围
+
+本许可适用于随附或明确引用本许可的 AMM 社区版中，权利人有权许可的原创代码、
+文档和示例（下称“本软件”）。权利人保留各自的著作权和未明确授予的权利。
+
+2. 个人免费使用
+
+在遵守本许可的前提下，权利人免费授予自然人一项非独占、不可转让的个人许可。
+你可以在自己控制的设备上下载、复制、备份、构建、运行和修改本软件，仅供本人
+学习、研究、复盘和管理自己的投资。你可以接入自己有权使用的数据和 API。
+个人使用自有资金投资取得收益，本身不构成本许可所指的商业使用。
+请在副本中保留本许可、版权声明和第三方声明。
+
+3. 须事先获得书面授权的用途
+
+以下要求同时适用于原版和修改版。第 4 条允许的活动除外。
+
+  • 任何商业使用，包括用于企业内部经营、为雇主或客户开展业务、提供付费分析、
+    收取订阅费、通过广告变现，或将本软件集成到商业产品中。
+  • 向他人提供本软件的功能，例如部署网站、托管看板或开放 API，即使服务免费。
+  • 向他人分发、转售或再许可本软件或其修改版，包括改名后发布和打包销售。
+
+其他超出个人自用范围的用途也须事先获得相关权利人的书面授权。可通过 X 联系
+项目维护者 @lefeiren129（https://x.com/lefeiren129），说明使用主体、用途、
+部署方式和是否收费。发送申请或未收到回复均不代表获得授权。
+
+4. GitHub 与项目贡献
+
+本许可不限制适用法律或 GitHub 服务条款已赋予你的权利，包括在 GitHub 上查看
+和 Fork 公开仓库。你可以为向原项目提交改动而公开必要的修改并发起 Pull Request。
+原项目地址为 https://github.com/lefeiren/AMM-Community
+
+仅提交你有权许可的内容。贡献者保留各自的著作权。除非另有书面约定，提交贡献
+即允许维护者免费、非独占地审查、复制、修改、合并该贡献，并按本许可将其作为
+社区版的一部分发布和分发。商业使用贡献须另行取得相关权利人的授权。
+
+5. 第三方组件、数据与风险
+
+第三方组件适用各自的许可，详见 NOTICE 和 licenses/。本许可不改变这些许可，
+也不授予第三方行情、数据接口、账户或 AMM 正式站的使用权。请遵守数据提供方
+的条款。本软件按现状提供，在适用法律允许的范围内不提供担保。行情和研究结果
+可能不完整或有误，不构成投资建议。
+
+
+English
+
+1. Scope
+
+This license covers the original code, documentation and examples that the
+rights holders have authority to license in versions of AMM Community that
+include or expressly reference this license (the Software). The rights
+holders retain their respective copyrights and all rights not expressly
+granted.
+
+2. Free personal use
+
+Subject to these terms, the rights holders grant individuals a free,
+non-exclusive, non-transferable license for personal use. You may download,
+copy, back up, build, run and modify the Software on devices you control
+solely for your own learning, research, market review and management of
+your own investments. You may connect data and APIs you have the right to
+use. Earning returns on your own invested funds does not, by itself,
+constitute commercial use under this license. Keep this license, copyright
+notices and third-party notices with your copies.
+
+3. Uses requiring prior written permission
+
+These requirements apply to the original and modified versions, subject to
+the exceptions in Section 4. Obtain written permission before any of the
+following uses.
+
+  • Any commercial use, including internal business operations, work for
+    an employer or client, paid analysis, subscriptions, advertising revenue
+    or integration into a commercial product.
+  • Making the Software's functionality available to others through a
+    website, hosted dashboard, API or similar service, even free of charge.
+  • Distributing, reselling or sublicensing the Software or modified
+    versions to others, including rebranding or selling it in a bundle.
+
+Other uses beyond personal use also require prior written permission from
+the relevant rights holders. To request permission, contact the maintainer
+on X at @lefeiren129 (https://x.com/lefeiren129). Describe who will use
+the Software, the intended use, deployment and any fees. A request or a
+lack of response does not constitute permission.
+
+4. GitHub and contributions
+
+This license does not limit rights you already have under applicable law
+or GitHub's Terms of Service, including viewing and forking a public
+repository on GitHub. You may publish the changes needed to submit a pull
+request to the original project at https://github.com/lefeiren/AMM-Community.
+
+Submit only contributions you have the right to license. Contributors
+retain their respective copyrights. Unless otherwise agreed in writing,
+by submitting a contribution you grant the maintainers non-exclusive,
+royalty-free permission to review, copy, modify and merge the contribution
+and to publish and distribute it as part of AMM Community under this
+license. Commercial use of contributions requires separate authorization
+from the relevant rights holders.
+
+5. Third-party components, data and risks
+
+Third-party components remain subject to their own licenses. See NOTICE
+and licenses/. This license leaves those terms unchanged and grants no
+rights to third-party market data, APIs, accounts or the hosted AMM service.
+Follow your data providers' terms. The Software is provided as is, without
+warranty to the extent permitted by applicable law. Market data and research
+results may be incomplete or inaccurate and do not constitute investment advice.

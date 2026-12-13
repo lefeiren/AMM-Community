@@ -8,6 +8,8 @@ AMM (ASHARE MARKET MAP) is a desktop browser dashboard for reviewing China’s A
 
 **[Visit the official AMM website](https://astockdata-amm.com/)**　|　Contact me on X · [@lefeiren129](https://x.com/lefeiren129)
 
+**Free for personal use. Commercial use requires prior written permission.** [Read the license](LICENSE) · [Request permission](https://x.com/lefeiren129)
+
 ![AMM heatmap with 144 simulated stocks grouped by sector](docs/market.png)
 
 ## Start here
@@ -69,8 +71,19 @@ python3 -B -m local_market
 
 To report a problem, include your operating system, version, steps to reproduce and expected result in [Issues](https://github.com/lefeiren/AMM-Community/issues). Use synthetic examples and keep tokens, personal details and local databases out of reports.
 
-## Rights and third-party notices
+## Personal use and commercial licensing
 
-The AMM Community source is public for inspection. The rights holders grant no additional license for the original project code at this time. Third-party components retain their own licenses and attributions. See [NOTICE](NOTICE) and [licenses](licenses/). Access to and use of market data are subject to each provider’s terms.
+AMM Community is source-available under the custom [AMM Community Personal Use License](LICENSE).
+
+| Use case | Permission |
+| --- | --- |
+| Run or modify AMM on your computer, connect data you have the right to use and research your own investments | Free for personal use. Returns on your own invested funds do not by themselves count as commercial use. |
+| View or fork the repository on GitHub and submit pull requests to this project | Allowed. Read Section 4 before contributing and check that you have the right to submit your changes. |
+| Use AMM for internal business operations, client projects, paid analysis, subscriptions, advertising revenue or commercial software | Prior written permission required. |
+| Host a website or API for others, or redistribute, rebrand and publish, or resell the original or modified software | Prior written permission required even if you charge nothing, except for activities covered by Section 4. |
+
+To request permission, contact [@lefeiren129 on X](https://x.com/lefeiren129). Describe who will use AMM, the intended use, deployment and any fees. Please also ask before any other use beyond personal use. The [full license](LICENSE) governs.
+
+Third-party components retain their own licenses and attributions. See [NOTICE](NOTICE) and [licenses](licenses/). The software license grants no rights to third-party market data or APIs. Each provider’s terms apply.
 
 TradingView Lightweight Charts™ · Copyright (с) 2025 TradingView, Inc. · [TradingView](https://www.tradingview.com/)

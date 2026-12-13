@@ -8,6 +8,8 @@ AMM（ASHARE MARKET MAP）是运行在自己电脑上的 A 股复盘看板。你
 
 **[访问 AMM 正式网站](https://astockdata-amm.com/)**　｜　在 X 上联系我 · [@lefeiren129](https://x.com/lefeiren129)
 
+**个人自用免费，商业使用须事先获得书面授权。** [查看完整许可](LICENSE) · [申请授权](https://x.com/lefeiren129)
+
 ![AMM 全市场云图，按行业分组的 144 只模拟个股](docs/market.png)
 
 ## 第一次打开
@@ -69,8 +71,19 @@ python3 -B -m local_market
 
 发现问题可在 [Issues](https://github.com/lefeiren/AMM-Community/issues) 写明系统、版本、复现步骤和预期结果。请用模拟数据复现，移除 Token、个人资料和本机数据库。
 
-## 权利与第三方组件
+## 个人使用与商业授权
 
-本仓库公开展示 AMM 社区版源码，权利人暂未对自有代码授予额外使用许可。第三方组件保留各自的许可和署名，详见 [NOTICE](NOTICE) 与 [licenses](licenses/)。行情数据的访问与使用受各数据提供方的条款约束。
+AMM 社区版公开源码，采用自定义的 [AMM 社区版个人使用许可](LICENSE)。常见场景如下。
+
+| 使用场景 | 授权要求 |
+| --- | --- |
+| 在自己的电脑上运行、修改代码，接入有权使用的行情，研究和复盘自己的投资 | 个人免费。自有资金的投资收益本身不构成商业使用 |
+| 在 GitHub 上查看、Fork 仓库，向本项目提交 Pull Request | 可以。提交前请阅读许可第 4 条，确认你有权提交相关内容 |
+| 用于企业内部业务、客户项目、收费分析、订阅服务、广告变现或商业软件 | 须事先获得书面授权 |
+| 架设网站或 API 供他人使用，或另行分发、改名发布、转售原版或修改版 | 即使免费也须事先获得书面授权，许可第 4 条允许的活动除外 |
+
+如需授权，请通过 X 联系 [@lefeiren129](https://x.com/lefeiren129)，说明使用主体、用途、部署方式和是否收费。其他超出个人自用范围的用途也请先申请。具体条款以[完整许可](LICENSE)为准。
+
+第三方组件保留各自的许可和署名，详见 [NOTICE](NOTICE) 与 [licenses](licenses/)。软件许可不包含第三方行情和接口授权，数据的访问与使用受各提供方的条款约束。
 
 TradingView Lightweight Charts™ · Copyright (с) 2025 TradingView, Inc. · [TradingView](https://www.tradingview.com/)
