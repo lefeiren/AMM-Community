@@ -6,7 +6,7 @@ AMM（ASHARE MARKET MAP）是运行在自己电脑上的 A 股复盘看板。你
 
 **0.2.0**　中文界面 · 离线演示 · CSV 导入 · 腾讯行情 · 个人 Tushare · 本地 SQLite
 
-在 X 上联系我 · [@lefeiren129](https://x.com/lefeiren129)
+**[访问 AMM 正式网站](https://astockdata-amm.com/)**　｜　在 X 上联系我 · [@lefeiren129](https://x.com/lefeiren129)
 
 ![AMM 全市场云图，按行业分组的 144 只模拟个股](docs/market.png)
 
