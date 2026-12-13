@@ -1,0 +1,25 @@
+{
+  "name": "amm-community",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "AMM 社区版 · 可自行接入数据的 A 股复盘地图",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test tests/*.test.js",
+    "check": "npm test && npm run build && node scripts/check-release.js"
+  },
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "dependencies": {
+    "lightweight-charts": "5.2.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "vite": "8.1.5",
+    "vite-plugin-singlefile": "2.3.3"
+  }
+}

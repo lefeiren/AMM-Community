@@ -1,0 +1,11 @@
+AMM Community 0.2.0
+Original AMM Community source code is public for inspection.
+No additional license is granted for the original code.
+Third-party components retain their own license terms.
+
+TradingView Lightweight Charts™
+Copyright (с) 2025 TradingView, Inc. https://www.tradingview.com/
+
+See licenses/ for the complete third-party notices and terms for Lightweight Charts,
+fancy-canvas, React, React DOM and scheduler. The offline HTML contains the same notices.
+The synthetic sample does not confer rights to any external market data.
