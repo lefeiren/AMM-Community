@@ -6,6 +6,8 @@ AMM (ASHARE MARKET MAP) is a desktop browser dashboard for reviewing China’s A
 
 **0.2.0**　Chinese interface · Offline demo · CSV import · Tencent · Personal Tushare access · Local SQLite
 
+Contact me on X · [@lefeiren129](https://x.com/lefeiren129)
+
 ![AMM heatmap with 144 simulated stocks grouped by sector](docs/market.png)
 
 ## Start here
